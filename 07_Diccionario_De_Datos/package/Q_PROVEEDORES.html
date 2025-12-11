@@ -1,0 +1,310 @@
+<html>
+<head>
+<meta http-equiv="content-type" content="text/html; charset=Cp1252" />
+<script src="Q_PROVEEDORES/report.js" type="text/javascript"></script>
+<link href="Q_PROVEEDORES/report.css" type="text/css" rel="stylesheet">
+</head>
+<body>
+<div class="banner">
+<table width="98%"><tr>
+<td><h2 class="banner">Q_PROVEEDORES</h2></td>
+</tr></table></div>
+<div id="maintabs">
+<div class="currentmaintab" onclick="onSelectMainTab(this, 0)">
+<div>
+<p>Doc</p>
+</div>
+</div>
+<div class="maintab" onclick="onSelectMainTab(this, 1)">
+<div>
+<p>Details</p>
+</div>
+</div>
+<div class="maintab" onclick="onSelectMainTab(this, 2)">
+<div>
+<p>Grants</p>
+</div>
+</div>
+<div class="maintab" onclick="onSelectMainTab(this, 3)">
+<div>
+<p>References</p>
+</div>
+</div>
+<div class="maintab" onclick="onSelectMainTab(this, 4)">
+<div>
+<p>Dependencies</p>
+</div>
+</div>
+<div class="maintab" onclick="onSelectMainTab(this, 5)">
+<div>
+<p>Code</p>
+</div>
+</div>
+</div>
+<br/>
+<div id="masterreports">
+<div id="Master.0">
+<div class="currentmasterreport">
+<TABLE CELLSPACING="0" CELLPADDING="1" WIDTH="100%" BORDER="0">
+<TR><TD CLASS="NavBarRow3" VALIGN="top"><FONT SIZE="-2">      SUMMARY:  <A HREF="#field_summary">FIELD</A> | <A HREF="#type_summary">TYPE</A> | <A HREF="#method_summary">METHOD</A></FONT></TD><TD CLASS="NavBarRow3" VALIGN="top"><FONT SIZE="-2"></TR></TABLE><HR><P>-----------------------------------------------------------------------------------------------</P><HR><P></P><A NAME="method_summary"></A><TABLE WIDTH="100%" CELLSPACING="0" CELLPADDING="3" BORDER="1"><TR CLASS="TableHeadingColor"><TD COLSPAN="2"><FONT SIZE="+2"><B>Method Summary</B></FONT></TD><TR CLASS="TableRowColor"><TD WIDTH="1%" VALIGN="top" ALIGN="right"><FONT SIZE="-1"><CODE>&nbsp;</CODE></FONT></TD><TD><CODE><B><A HREF="#Actualizar_Datos_prov">Actualizar_Datos_prov</A></B>( p_Data_Prov t_proveedores % ROWTYPE , p_otro_cont VARCHAR , p_ult_fech VARCHAR ) </CODE><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-----------------------------------------------------------------------------------------------</TD></TR>
+<TR CLASS="TableRowColor"><TD WIDTH="1%" VALIGN="top" ALIGN="right"><FONT SIZE="-1"><CODE>&nbsp;</CODE></FONT></TD><TD><CODE><B><A HREF="#Eliminar_Datos_prov">Eliminar_Datos_prov</A></B>( p_ID_Prov t_proveedores . prov_prov % TYPE ) </CODE><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-----------------------------------------------------------------------------------------------</TD></TR>
+<TR CLASS="TableRowColor"><TD WIDTH="1%" VALIGN="top" ALIGN="right"><FONT SIZE="-1"><CODE>&nbsp;</CODE></FONT></TD><TD><CODE><B><A HREF="#Establecer_vg_compania">Establecer_vg_compania</A></B>( p_compania t_companias . comp_comp % TYPE ) </CODE><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-----------------------------------------------------------------------------------------------</TD></TR>
+<TR CLASS="TableRowColor"><TD WIDTH="1%" VALIGN="top" ALIGN="right"><FONT SIZE="-1"><CODE>&nbsp;</CODE></FONT></TD><TD><CODE><B><A HREF="#Establecer_vg_tipo_prov">Establecer_vg_tipo_prov</A></B>( p_tipo_prov t_proveedores . prov_estado % TYPE ) </CODE><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-----------------------------------------------------------------------------------------------</TD></TR>
+<TR CLASS="TableRowColor"><TD WIDTH="1%" VALIGN="top" ALIGN="right"><FONT SIZE="-1"><CODE>&nbsp;</CODE></FONT></TD><TD><CODE><B><A HREF="#Establecer_vg_tipo_prov_2">Establecer_vg_tipo_prov_2</A></B>( p_tipo_prov t_proveedores . prov_estado % TYPE ) </CODE><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-----------------------------------------------------------------------------------------------</TD></TR>
+<TR CLASS="TableRowColor"><TD WIDTH="1%" VALIGN="top" ALIGN="right"><FONT SIZE="-1"><CODE>&nbsp;</CODE></FONT></TD><TD><CODE><B><A HREF="#Insertar_Datos_prov">Insertar_Datos_prov</A></B>( p_Data_Prov t_proveedores % ROWTYPE ) </CODE><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-----------------------------------------------------------------------------------------------</TD></TR>
+<TR CLASS="TableRowColor"><TD WIDTH="1%" VALIGN="top" ALIGN="right"><FONT SIZE="-1"><CODE>&nbsp;</CODE></FONT></TD><TD><CODE><B><A HREF="#obtener_companias_x_prov">obtener_companias_x_prov</A></B>( p_prov t_prov_x_comp . prcp_prov % TYPE ) RETURN VARCHAR ; </CODE><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-----------------------------------------------------------------------------------------------</TD></TR>
+<TR CLASS="TableRowColor"><TD WIDTH="1%" VALIGN="top" ALIGN="right"><FONT SIZE="-1"><CODE>&nbsp;</CODE></FONT></TD><TD><CODE><B><A HREF="#obtener_nro_provs">obtener_nro_provs</A></B></CODE><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-----------------------------------------------------------------------------------------------</TD></TR>
+<TR CLASS="TableRowColor"><TD WIDTH="1%" VALIGN="top" ALIGN="right"><FONT SIZE="-1"><CODE>&nbsp;</CODE></FONT></TD><TD><CODE><B><A HREF="#obtener_provs_x_est_y_cgra">obtener_provs_x_est_y_cgra</A></B>( p_estado t_proveedores . prov_estado % TYPE , p_subcgria t_subcategorias . sbcg_sbcg % TYPE , p_categoria t_categorias . cgra_cgra % TYPE ) RETURN NUMBER ; </CODE><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-----------------------------------------------------------------------------------------------</TD></TR>
+<TR CLASS="TableRowColor"><TD WIDTH="1%" VALIGN="top" ALIGN="right"><FONT SIZE="-1"><CODE>&nbsp;</CODE></FONT></TD><TD><CODE><B><A HREF="#obtener_vg_compania">obtener_vg_compania</A></B></CODE><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-----------------------------------------------------------------------------------------------</TD></TR>
+<TR CLASS="TableRowColor"><TD WIDTH="1%" VALIGN="top" ALIGN="right"><FONT SIZE="-1"><CODE>&nbsp;</CODE></FONT></TD><TD><CODE><B><A HREF="#obtener_vg_tipo_prov">obtener_vg_tipo_prov</A></B></CODE><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-----------------------------------------------------------------------------------------------</TD></TR>
+<TR CLASS="TableRowColor"><TD WIDTH="1%" VALIGN="top" ALIGN="right"><FONT SIZE="-1"><CODE>&nbsp;</CODE></FONT></TD><TD><CODE><B><A HREF="#obtener_vg_tipo_prov_2">obtener_vg_tipo_prov_2</A></B></CODE><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-----------------------------------------------------------------------------------------------</TD></TR>
+<TR CLASS="TableRowColor"><TD WIDTH="1%" VALIGN="top" ALIGN="right"><FONT SIZE="-1"><CODE>&nbsp;</CODE></FONT></TD><TD><CODE><B><A HREF="#operar_informacion_provs">operar_informacion_provs</A></B>( p_Data_Prov t_proveedores % ROWTYPE , p_operacion VARCHAR , p_otro_cont VARCHAR , p_ult_fech VARCHAR ) </CODE><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-----------------------------------------------------------------------------------------------</TD></TR>
+</TABLE>
+<P></P><A NAME="method_detail"></A><TABLE WIDTH="100%" CELLSPACING="0" CELLPADDING="3" BORDER="1"><TR CLASS="TableHeadingColor"><TD COLSPAN="2"><FONT SIZE="+2"><B>Method Detail</B></FONT></TD></TABLE><A NAME="Actualizar_Datos_prov"></A>
+<H3>Actualizar_Datos_prov</H3><PRE>          <B>Actualizar_Datos_prov</B>( p_Data_Prov t_proveedores % ROWTYPE , p_otro_cont VARCHAR , p_ult_fech VARCHAR ) </PRE><DL>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-----------------------------------------------------------------------------------------------<DD><DL></DL></DD></DL><HR><A NAME="Eliminar_Datos_prov"></A>
+<H3>Eliminar_Datos_prov</H3><PRE>          <B>Eliminar_Datos_prov</B>( p_ID_Prov t_proveedores . prov_prov % TYPE ) </PRE><DL>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-----------------------------------------------------------------------------------------------<DD><DL></DL></DD></DL><HR><A NAME="Establecer_vg_compania"></A>
+<H3>Establecer_vg_compania</H3><PRE>          <B>Establecer_vg_compania</B>( p_compania t_companias . comp_comp % TYPE ) </PRE><DL>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-----------------------------------------------------------------------------------------------<DD><DL></DL></DD></DL><HR><A NAME="Establecer_vg_tipo_prov"></A>
+<H3>Establecer_vg_tipo_prov</H3><PRE>          <B>Establecer_vg_tipo_prov</B>( p_tipo_prov t_proveedores . prov_estado % TYPE ) </PRE><DL>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-----------------------------------------------------------------------------------------------<DD><DL></DL></DD></DL><HR><A NAME="Establecer_vg_tipo_prov_2"></A>
+<H3>Establecer_vg_tipo_prov_2</H3><PRE>          <B>Establecer_vg_tipo_prov_2</B>( p_tipo_prov t_proveedores . prov_estado % TYPE ) </PRE><DL>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-----------------------------------------------------------------------------------------------<DD><DL></DL></DD></DL><HR><A NAME="Insertar_Datos_prov"></A>
+<H3>Insertar_Datos_prov</H3><PRE>          <B>Insertar_Datos_prov</B>( p_Data_Prov t_proveedores % ROWTYPE ) </PRE><DL>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-----------------------------------------------------------------------------------------------<DD><DL></DL></DD></DL><HR><A NAME="obtener_companias_x_prov"></A>
+<H3>obtener_companias_x_prov</H3><PRE>          <B>obtener_companias_x_prov</B>( p_prov t_prov_x_comp . prcp_prov % TYPE ) RETURN VARCHAR ; </PRE><DL>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-----------------------------------------------------------------------------------------------<DD><DL></DL></DD></DL><HR><A NAME="obtener_nro_provs"></A>
+<H3>obtener_nro_provs</H3><PRE>          <B>obtener_nro_provs</B></PRE><DL>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-----------------------------------------------------------------------------------------------<DD><DL></DL></DD></DL><HR><A NAME="obtener_provs_x_est_y_cgra"></A>
+<H3>obtener_provs_x_est_y_cgra</H3><PRE>          <B>obtener_provs_x_est_y_cgra</B>( p_estado t_proveedores . prov_estado % TYPE , p_subcgria t_subcategorias . sbcg_sbcg % TYPE , p_categoria t_categorias . cgra_cgra % TYPE ) RETURN NUMBER ; </PRE><DL>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-----------------------------------------------------------------------------------------------<DD><DL></DL></DD></DL><HR><A NAME="obtener_vg_compania"></A>
+<H3>obtener_vg_compania</H3><PRE>          <B>obtener_vg_compania</B></PRE><DL>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-----------------------------------------------------------------------------------------------<DD><DL></DL></DD></DL><HR><A NAME="obtener_vg_tipo_prov"></A>
+<H3>obtener_vg_tipo_prov</H3><PRE>          <B>obtener_vg_tipo_prov</B></PRE><DL>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-----------------------------------------------------------------------------------------------<DD><DL></DL></DD></DL><HR><A NAME="obtener_vg_tipo_prov_2"></A>
+<H3>obtener_vg_tipo_prov_2</H3><PRE>          <B>obtener_vg_tipo_prov_2</B></PRE><DL>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-----------------------------------------------------------------------------------------------<DD><DL></DL></DD></DL><HR><A NAME="operar_informacion_provs"></A>
+<H3>operar_informacion_provs</H3><PRE>          <B>operar_informacion_provs</B>( p_Data_Prov t_proveedores % ROWTYPE , p_operacion VARCHAR , p_otro_cont VARCHAR , p_ult_fech VARCHAR ) </PRE><DL>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-----------------------------------------------------------------------------------------------<DD><DL></DL></DD></DL><HR><TABLE CELLSPACING="0" CELLPADDING="1" WIDTH="100%" BORDER="0">
+<TR><TD CLASS="NavBarRow3" VALIGN="top"><FONT SIZE="-2">      SUMMARY:  <A HREF="#field_summary">FIELD</A> | <A HREF="#type_summary">TYPE</A> | <A HREF="#method_summary">METHOD</A></FONT></TD><TD CLASS="NavBarRow3" VALIGN="top"><FONT SIZE="-2"></TR></TABLE></div>
+</div>
+<div id="Master.1">
+<div class="masterreport">
+<table id="Table.0" cellpadding="0" cellspacing="0" summary="">
+<th>NAME</th>
+<th>VALUE</th>
+</tr>
+<tr>
+<td>OWNER</td>
+<td>GS_PROV</td>
+</tr>
+<tr>
+<td>OBJECT_NAME</td>
+<td>Q_PROVEEDORES</td>
+</tr>
+<tr>
+<td>SUBOBJECT_NAME</td>
+<td>null</td>
+</tr>
+<tr>
+<td>OBJECT_ID</td>
+<td>77344</td>
+</tr>
+<tr>
+<td>DATA_OBJECT_ID</td>
+<td>null</td>
+</tr>
+<tr>
+<td>OBJECT_TYPE</td>
+<td>PACKAGE</td>
+</tr>
+<tr>
+<td>CREATED</td>
+<td>11/05/24</td>
+</tr>
+<tr>
+<td>LAST_DDL_TIME</td>
+<td>17/05/24</td>
+</tr>
+<tr>
+<td>TIMESTAMP</td>
+<td>2024-05-17:01:24:15</td>
+</tr>
+<tr>
+<td>STATUS</td>
+<td>VALID</td>
+</tr>
+<tr>
+<td>TEMPORARY</td>
+<td>N</td>
+</tr>
+<tr>
+<td>GENERATED</td>
+<td>N</td>
+</tr>
+<tr>
+<td>SECONDARY</td>
+<td>N</td>
+</tr>
+<tr>
+<td>NAMESPACE</td>
+<td>1</td>
+</tr>
+<tr>
+<td>EDITION_NAME</td>
+<td>null</td>
+</tr>
+<tr>
+<td>SHARING</td>
+<td>NONE</td>
+</tr>
+<tr>
+<td>EDITIONABLE</td>
+<td>N</td>
+</tr>
+<tr>
+<td>ORACLE_MAINTAINED</td>
+<td>N</td>
+</tr>
+<tr>
+<td>APPLICATION</td>
+<td>N</td>
+</tr>
+<tr>
+<td>DEFAULT_COLLATION</td>
+<td>USING_NLS_COMP</td>
+</tr>
+<tr>
+<td>DUPLICATED</td>
+<td>N</td>
+</tr>
+<tr>
+<td>SHARDED</td>
+<td>N</td>
+</tr>
+<tr>
+<td>CREATED_APPID</td>
+<td>null</td>
+</tr>
+<tr>
+<td>CREATED_VSNID</td>
+<td>null</td>
+</tr>
+<tr>
+<td>MODIFIED_APPID</td>
+<td>null</td>
+</tr>
+<tr>
+<td>MODIFIED_VSNID</td>
+<td>null</td>
+</tr>
+</table>
+</div>
+</div>
+<div id="Master.2">
+<div class="masterreport">
+<table id="Table.1" cellpadding="0" cellspacing="0" summary="">
+<tr>
+<th>PRIVILEGE</th>
+<th>GRANTEE</th>
+<th>GRANTABLE</th>
+<th>GRANTOR</th>
+<th>OBJECT_NAME</th>
+</tr>
+</table>
+</div>
+</div>
+<div id="Master.3">
+<div class="masterreport">
+<table id="Table.2" cellpadding="0" cellspacing="0" summary="">
+<tr>
+<th>NAME</th>
+<th>OWNER</th>
+<th>TYPE</th>
+<th>OBJECT_ID</th>
+<th>STATUS</th>
+<th>TYPE_LINK</th>
+</tr>
+</table>
+</div>
+</div>
+<div id="Master.4">
+<div class="masterreport">
+<table id="Table.3" cellpadding="0" cellspacing="0" summary="">
+<tr>
+<th>NAME</th>
+<th>OWNER</th>
+<th>TYPE</th>
+<th>OBJECT_ID</th>
+<th>STATUS</th>
+<th>TYPE_LINK</th>
+</tr>
+</table>
+</div>
+</div>
+<div id="Master.5">
+<div class="masterreport">
+<pre>
+PACKAGE q_proveedores IS
+-------------------------------------------------------------------------------------------------
+--variables globales
+-------------------------------------------------------------------------------------------------
+vg_tipo_prov   t_proveedores.prov_tipo_prov%TYPE;
+vg_tipo_prov_2 t_proveedores.prov_tipo_prov%TYPE;
+vg_compania    t_companias.comp_comp%TYPE;
+-------------------------------------------------------------------------------------------------
+--TYPE
+-------------------------------------------------------------------------------------------------
+
+-------------------------------------------------------------------------------------------------
+--Procedure - Function
+-------------------------------------------------------------------------------------------------
+PROCEDURE Insertar_Datos_prov (
+                                 p_Data_Prov t_proveedores%ROWTYPE
+                              );
+-------------------------------------------------------------------------------------------------
+PROCEDURE Actualizar_Datos_prov (
+                                   p_Data_Prov t_proveedores%ROWTYPE
+                                  ,p_otro_cont VARCHAR
+                                  ,p_ult_fech  VARCHAR
+                                );
+-------------------------------------------------------------------------------------------------
+PROCEDURE Eliminar_Datos_prov (
+                                   p_ID_Prov t_proveedores.prov_prov%TYPE
+                              );
+-------------------------------------------------------------------------------------------------
+PROCEDURE operar_informacion_provs (
+                                       p_Data_Prov t_proveedores%ROWTYPE
+                                      ,p_operacion VARCHAR
+                                      ,p_otro_cont VARCHAR
+                                      ,p_ult_fech  VARCHAR
+                                   );
+-------------------------------------------------------------------------------------------------
+PROCEDURE Establecer_vg_tipo_prov (
+                                      p_tipo_prov t_proveedores.prov_estado%TYPE
+                                  );
+-------------------------------------------------------------------------------------------------
+PROCEDURE Establecer_vg_tipo_prov_2 (
+                                        p_tipo_prov t_proveedores.prov_estado%TYPE
+                                    );
+-------------------------------------------------------------------------------------------------
+PROCEDURE Establecer_vg_compania (
+                                     p_compania t_companias.comp_comp%TYPE
+                                 );
+-------------------------------------------------------------------------------------------------
+FUNCTION obtener_companias_x_prov (
+                                     p_prov t_prov_x_comp.prcp_prov%TYPE
+                                  )
+RETURN VARCHAR;
+-------------------------------------------------------------------------------------------------
+FUNCTION obtener_provs_x_est_y_cgra (
+                                        p_estado    t_proveedores.prov_estado%TYPE
+                                       ,p_subcgria  t_subcategorias.sbcg_sbcg%TYPE
+                                       ,p_categoria t_categorias.cgra_cgra%TYPE
+                                    )
+RETURN NUMBER;
+-------------------------------------------------------------------------------------------------
+FUNCTION obtener_nro_provs RETURN NUMBER;
+-------------------------------------------------------------------------------------------------
+FUNCTION obtener_vg_tipo_prov RETURN VARCHAR;
+-------------------------------------------------------------------------------------------------
+FUNCTION obtener_vg_tipo_prov_2 RETURN VARCHAR;
+-------------------------------------------------------------------------------------------------
+FUNCTION obtener_vg_compania RETURN VARCHAR;
+-------------------------------------------------------------------------------------------------
+--
+END q_proveedores;
+</pre>
+</div>
+</div>
+</div>
+</body>
+</html>

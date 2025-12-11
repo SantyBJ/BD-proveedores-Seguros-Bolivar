@@ -1,0 +1,285 @@
+<html>
+<head>
+<meta http-equiv="content-type" content="text/html; charset=Cp1252" />
+<script src="G_PROV_X_COMP/report.js" type="text/javascript"></script>
+<link href="G_PROV_X_COMP/report.css" type="text/css" rel="stylesheet">
+</head>
+<body>
+<div class="banner">
+<table width="98%"><tr>
+<td><h2 class="banner">G_PROV_X_COMP</h2></td>
+</tr></table></div>
+<div id="maintabs">
+<div class="currentmaintab" onclick="onSelectMainTab(this, 0)">
+<div>
+<p>Details</p>
+</div>
+</div>
+<div class="maintab" onclick="onSelectMainTab(this, 1)">
+<div>
+<p>Grants</p>
+</div>
+</div>
+<div class="maintab" onclick="onSelectMainTab(this, 2)">
+<div>
+<p>References</p>
+</div>
+</div>
+<div class="maintab" onclick="onSelectMainTab(this, 3)">
+<div>
+<p>Dependencies</p>
+</div>
+</div>
+<div class="maintab" onclick="onSelectMainTab(this, 4)">
+<div>
+<p>Code</p>
+</div>
+</div>
+</div>
+<br/>
+<div id="masterreports">
+<div id="Master.0">
+<div class="currentmasterreport">
+<table id="Table.0" cellpadding="0" cellspacing="0" summary="">
+<th>NAME</th>
+<th>VALUE</th>
+</tr>
+<tr>
+<td>OWNER</td>
+<td>GS_PROV</td>
+</tr>
+<tr>
+<td>OBJECT_NAME</td>
+<td>G_PROV_X_COMP</td>
+</tr>
+<tr>
+<td>SUBOBJECT_NAME</td>
+<td>null</td>
+</tr>
+<tr>
+<td>OBJECT_ID</td>
+<td>76870</td>
+</tr>
+<tr>
+<td>DATA_OBJECT_ID</td>
+<td>null</td>
+</tr>
+<tr>
+<td>OBJECT_TYPE</td>
+<td>TRIGGER</td>
+</tr>
+<tr>
+<td>CREATED</td>
+<td>05/05/24</td>
+</tr>
+<tr>
+<td>LAST_DDL_TIME</td>
+<td>11/05/24</td>
+</tr>
+<tr>
+<td>TIMESTAMP</td>
+<td>2024-05-11:18:09:13</td>
+</tr>
+<tr>
+<td>STATUS</td>
+<td>VALID</td>
+</tr>
+<tr>
+<td>TEMPORARY</td>
+<td>N</td>
+</tr>
+<tr>
+<td>GENERATED</td>
+<td>N</td>
+</tr>
+<tr>
+<td>SECONDARY</td>
+<td>N</td>
+</tr>
+<tr>
+<td>NAMESPACE</td>
+<td>3</td>
+</tr>
+<tr>
+<td>EDITION_NAME</td>
+<td>null</td>
+</tr>
+<tr>
+<td>SHARING</td>
+<td>NONE</td>
+</tr>
+<tr>
+<td>EDITIONABLE</td>
+<td>N</td>
+</tr>
+<tr>
+<td>ORACLE_MAINTAINED</td>
+<td>N</td>
+</tr>
+<tr>
+<td>APPLICATION</td>
+<td>N</td>
+</tr>
+<tr>
+<td>DEFAULT_COLLATION</td>
+<td>USING_NLS_COMP</td>
+</tr>
+<tr>
+<td>DUPLICATED</td>
+<td>N</td>
+</tr>
+<tr>
+<td>SHARDED</td>
+<td>N</td>
+</tr>
+<tr>
+<td>CREATED_APPID</td>
+<td>null</td>
+</tr>
+<tr>
+<td>CREATED_VSNID</td>
+<td>null</td>
+</tr>
+<tr>
+<td>MODIFIED_APPID</td>
+<td>null</td>
+</tr>
+<tr>
+<td>MODIFIED_VSNID</td>
+<td>null</td>
+</tr>
+</table>
+</div>
+</div>
+<div id="Master.1">
+<div class="masterreport">
+<table id="Table.1" cellpadding="0" cellspacing="0" summary="">
+<tr>
+<th>PRIVILEGE</th>
+<th>GRANTEE</th>
+<th>GRANTABLE</th>
+<th>GRANTOR</th>
+<th>OBJECT_NAME</th>
+</tr>
+</table>
+</div>
+</div>
+<div id="Master.2">
+<div class="masterreport">
+<table id="Table.2" cellpadding="0" cellspacing="0" summary="">
+<tr>
+<th>NAME</th>
+<th>OWNER</th>
+<th>TYPE</th>
+<th>OBJECT_ID</th>
+<th>STATUS</th>
+<th>TYPE_LINK</th>
+</tr>
+</table>
+</div>
+</div>
+<div id="Master.3">
+<div class="masterreport">
+<table id="Table.3" cellpadding="0" cellspacing="0" summary="">
+<tr>
+<th>NAME</th>
+<th>OWNER</th>
+<th>TYPE</th>
+<th>OBJECT_ID</th>
+<th>STATUS</th>
+<th>TYPE_LINK</th>
+</tr>
+</table>
+</div>
+</div>
+<div id="Master.4">
+<div class="masterreport">
+<pre>
+TRIGGER g_prov_x_comp
+AFTER INSERT OR UPDATE OR DELETE ON t_prov_x_comp
+FOR EACH ROW
+--
+DECLARE
+    --
+    CURSOR c_historico_cont IS
+        SELECT NVL(MAX(hspr_hspr), 0) + 1
+          FROM t_historico_prov
+         WHERE hspr_proveedor = NVL(:NEW.prcp_prov, :OLD.prcp_prov);
+    --
+    vr_datos_historico t_historico_prov%ROWTYPE;
+    --
+BEGIN
+    --
+    IF INSERTING THEN
+        --
+        vr_datos_historico.hspr_cambio_abrev := 'Registra area (INSERT).';
+        vr_datos_historico.hspr_desc_cambio  := 'prcp_prov   : ' || :NEW.prcp_prov
+                                  || CHR(10) || 'prcp_comp   : ' || :NEW.prcp_comp
+                                  || CHR(10) || 'prcp_fec_aud: ' || :NEW.prcp_fec_aud;
+        --
+    ELSIF UPDATING THEN
+        --
+        vr_datos_historico.hspr_cambio_abrev := 'Actualiza area (UPDATE).';
+        --
+        IF UPDATING ('prcp_comp') THEN
+            --
+            vr_datos_historico.hspr_desc_cambio := vr_datos_historico.hspr_desc_cambio || CHR(10) || 'prcp_comp: Antes - ' || :OLD.prcp_comp || ', Despues - ' || :NEW.prcp_comp;
+            --
+        END IF;
+        --
+        IF UPDATING ('prcp_fec_aud') THEN
+            --
+            vr_datos_historico.hspr_desc_cambio := vr_datos_historico.hspr_desc_cambio || CHR(10) || 'prcp_fec_aud: Antes - ' || :OLD.prcp_fec_aud || ', Despues - ' || :NEW.prcp_fec_aud;
+            --
+        END IF;
+        --
+    ELSE
+        --
+        vr_datos_historico.hspr_cambio_abrev := 'Elimina area (DELETE)';
+        vr_datos_historico.hspr_desc_cambio  := 'prcp_prov   : ' || :OLD.prcp_prov
+                                  || CHR(10) || 'prcp_comp   : ' || :OLD.prcp_comp
+                                  || CHR(10) || 'prcp_fec_aud: ' || :OLD.prcp_fec_aud;
+        --
+    END IF;
+    --
+    vr_datos_historico.hspr_proveedor := NVL(:NEW.prcp_prov, :OLD.prcp_prov);
+    --
+    OPEN  c_historico_cont;
+    FETCH c_historico_cont INTO vr_datos_historico.hspr_hspr;
+    CLOSE c_historico_cont;
+    --
+    vr_datos_historico.hspr_usua_cambio  := USER;
+    vr_datos_historico.hspr_fecha_cambio := SYSDATE;
+    --
+    q_historicos.Insertar_Historico_Prov(
+                                            vr_datos_historico
+                                        );
+    --
+EXCEPTION
+    --
+    WHEN OTHERS THEN
+        --
+        IF INSERTING THEN
+            --
+            vr_datos_historico.hspr_cambio_abrev := 'Insertando';
+            --
+        ELSIF UPDATING THEN
+            --
+            vr_datos_historico.hspr_cambio_abrev := 'Actualizando';
+            --
+        ELSE
+            --
+            vr_datos_historico.hspr_cambio_abrev := 'Eliminando';
+            --
+        END IF;
+        --
+        RAISE_APPLICATION_ERROR(-20002, 'ERROR ' || vr_datos_historico.hspr_cambio_abrev || ' en TRIGGER g_hspr_x_comp: ' || SQLERRM);
+        --
+    --
+END;
+</pre>
+</div>
+</div>
+</div>
+</body>
+</html>

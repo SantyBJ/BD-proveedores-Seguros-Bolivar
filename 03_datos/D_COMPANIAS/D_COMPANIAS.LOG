@@ -1,0 +1,57 @@
+
+SQL*Loader: Release 18.0.0.0.0 - Production on Sáb Mar 30 20:20:00 2024
+Version 18.4.0.0.0
+
+Copyright (c) 1982, 2019, Oracle and/or its affiliates.  All rights reserved.
+
+Archivo de Control:   .\D_COMPANIAS.CTL
+Juego de caracteres UTF8 especificado para todas las entradas.
+
+Archivo de Datos:      .\D_COMPANIAS.CTL
+  Archivo de Errores:     .\D_COMPANIAS.bad
+  Desechar Archivo:  ninguno especificado
+ 
+ (Permitir todos los registros desechados)
+
+Número a cargar: ALL
+Número que omitir: 0
+Errores permitidos: 50
+Matriz de enlace:     250 filas, máximo de 1048576 bytes
+Continuación:    ninguno especificado
+Ruta de acceso utilizada:      Convencional
+
+Tabla GS_PROV.T_COMPANIAS, cargada de cada registro lógico.
+Opción INSERT activa para esta tabla: APPEND
+
+   Nombre Columna                  Posición   Long  Term Entorno Tipo de Dato
+------------------------------ ---------- ----- ---- ---- ---------------------
+COMP_COMP                           FIRST     *   ;  O(") CHARACTER            
+COMP_NOMBRE                          NEXT     *   ;  O(") CHARACTER            
+COMP_FEC_CRE                         NEXT     *   ;  O(") DATE DD/MM/YYYY      
+COMP_LOGO_RUTA                       NEXT   100   ;  O(") CHARACTER            
+  (CAMPO FILLER)
+COMP_LOGO                         DERIVED     *  EOF      CHARACTER            
+    LOBFILE dinámico. Nombre de archivo en el campo COMP_LOGO_RUTA
+    Juego de caracteres UTF8 especificado para todas las entradas.
+
+
+Tabla GS_PROV.T_COMPANIAS:
+  11 Filas cargadas correctamente.
+  0 Filas no cargadas debido a errores de datos.
+  0 Filas no cargadas porque todas las cláusulas WHEN han fallado.
+  0 Filas no cargadas porque todos los campos eran nulos.
+
+
+Espacio asignado a matriz de enlace:           219000 bytes (250 filas)
+Bytes de buffer de lectura: 1048576
+
+Total de registros lógicos omitidos:          0
+Total de registros lógicos leídos:          11
+Total de registros lógicos rechazados:         0
+Total de registros lógicos desechados:        0
+
+La ejecución empezó en Sáb Mar 30 20:20:00 2024
+La ejecución terminó en Sáb Mar 30 20:20:02 2024
+
+Tiempo transcurrido:     00:00:01.62
+Tiempo de CPU:         00:00:00.04

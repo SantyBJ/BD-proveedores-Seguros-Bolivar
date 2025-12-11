@@ -1,0 +1,50 @@
+;;; 
+Export: Release 18.0.0.0.0 - Production on Dom May 19 22:52:52 2024
+Version 18.4.0.0.0
+
+Copyright (c) 1982, 2019, Oracle and/or its affiliates.  All rights reserved.
+;;; 
+Conectado a: Oracle Database 18c Express Edition Release 18.0.0.0.0 - Production
+Iniciando "SYSTEM"."SYS_EXPORT_SCHEMA_01":  system/********@localhost/XE schemas=gs_prov dumpfile=RespaldoProveedores.dmp logfile=lgrsprov.log 
+Procesando el tipo de objeto SCHEMA_EXPORT/TABLE/TABLE_DATA
+Procesando el tipo de objeto SCHEMA_EXPORT/PACKAGE/PACKAGE_BODY
+Procesando el tipo de objeto SCHEMA_EXPORT/TABLE/INDEX/STATISTICS/INDEX_STATISTICS
+Procesando el tipo de objeto SCHEMA_EXPORT/TABLE/STATISTICS/TABLE_STATISTICS
+Procesando el tipo de objeto SCHEMA_EXPORT/STATISTICS/MARKER
+Procesando el tipo de objeto SCHEMA_EXPORT/DEFAULT_ROLE
+Procesando el tipo de objeto SCHEMA_EXPORT/PRE_SCHEMA/PROCACT_SCHEMA
+Procesando el tipo de objeto SCHEMA_EXPORT/TABLE/TABLE
+Procesando el tipo de objeto SCHEMA_EXPORT/TABLE/IDENTITY_COLUMN
+Procesando el tipo de objeto SCHEMA_EXPORT/PACKAGE/PACKAGE_SPEC
+Procesando el tipo de objeto SCHEMA_EXPORT/PACKAGE/COMPILE_PACKAGE/PACKAGE_SPEC/ALTER_PACKAGE_SPEC
+Procesando el tipo de objeto SCHEMA_EXPORT/VIEW/VIEW
+Procesando el tipo de objeto SCHEMA_EXPORT/TABLE/INDEX/INDEX
+Procesando el tipo de objeto SCHEMA_EXPORT/TABLE/CONSTRAINT/CONSTRAINT
+Procesando el tipo de objeto SCHEMA_EXPORT/TABLE/CONSTRAINT/REF_CONSTRAINT
+Procesando el tipo de objeto SCHEMA_EXPORT/TABLE/TRIGGER
+. . "GS_PROV"."T_HISTORICO_PROV"                438.9 KB    2019 filas exportadas
+. . "GS_PROV"."T_HISTORICO_CONT"                167.7 KB     881 filas exportadas
+. . "GS_PROV"."T_PROVEEDORES"                   119.1 KB     672 filas exportadas
+. . "GS_PROV"."T_CONTACTOS"                     60.59 KB     878 filas exportadas
+. . "GS_PROV"."T_PROV_X_COMP"                   50.64 KB    1329 filas exportadas
+. . "GS_PROV"."T_HISTORICO_EMPL"                20.27 KB      32 filas exportadas
+. . "GS_PROV"."T_EMPLEADOS"                     19.61 KB      31 filas exportadas
+. . "GS_PROV"."T_COMPANIAS"                     499.5 KB      11 filas exportadas
+. . "GS_PROV"."T_CIUDADES"                      11.60 KB     217 filas exportadas
+. . "GS_PROV"."T_SUBCATEGORIAS"                 9.132 KB      55 filas exportadas
+. . "GS_PROV"."T_DEPARTAMENTOS"                 8.796 KB     138 filas exportadas
+. . "GS_PROV"."T_DEPENDENCIA"                   7.359 KB      10 filas exportadas
+. . "GS_PROV"."T_ASIGNACION_PRIVS"              6.898 KB      31 filas exportadas
+. . "GS_PROV"."T_ROLES"                         6.070 KB       6 filas exportadas
+. . "GS_PROV"."T_TABLAS"                        6.062 KB      20 filas exportadas
+. . "GS_PROV"."T_MODULOS"                       5.992 KB       9 filas exportadas
+. . "GS_PROV"."T_CARGOS"                        6.015 KB      17 filas exportadas
+. . "GS_PROV"."T_CATEGORIAS"                    5.812 KB      11 filas exportadas
+. . "GS_PROV"."T_PAISES"                        5.726 KB      12 filas exportadas
+. . "GS_PROV"."T_PERMISOS"                      5.609 KB       6 filas exportadas
+. . "GS_PROV"."T_AREA"                          5.601 KB       3 filas exportadas
+La tabla maestra "SYSTEM"."SYS_EXPORT_SCHEMA_01" se ha cargado/descargado correctamente
+******************************************************************************
+El juego de archivos de volcado para SYSTEM.SYS_EXPORT_SCHEMA_01 es:
+  C:\APP\USUARIO\PRODUCT\18.0.0\ADMIN\XE\DPDUMP\RESPALDOPROVEEDORES.DMP
+El trabajo "SYSTEM"."SYS_EXPORT_SCHEMA_01" ha terminado correctamente en Dom May 19 22:53:50 2024 elapsed 0 00:00:57

@@ -1,0 +1,72 @@
+
+SQL*Loader: Release 18.0.0.0.0 - Production on Sáb May 11 18:46:19 2024
+Version 18.4.0.0.0
+
+Copyright (c) 1982, 2019, Oracle and/or its affiliates.  All rights reserved.
+
+Archivo de Control:   ./D_PROVEEDORES.CTL
+Juego de caracteres UTF8 especificado para todas las entradas.
+
+Archivo de Datos:      ./D_PROVEEDORES.CTL
+  Archivo de Errores:     ./D_PROVEEDORES.bad
+  Desechar Archivo:  ninguno especificado
+ 
+ (Permitir todos los registros desechados)
+
+Número a cargar: ALL
+Número que omitir: 0
+Errores permitidos: 50
+Matriz de enlace:     250 filas, máximo de 1048576 bytes
+Continuación:    ninguno especificado
+Ruta de acceso utilizada:      Convencional
+
+Tabla GS_PROV.T_PROVEEDORES, cargada de cada registro lógico.
+Opción INSERT activa para esta tabla: APPEND
+
+   Nombre Columna                  Posición   Long  Term Entorno Tipo de Dato
+------------------------------ ---------- ----- ---- ---- ---------------------
+PROV_PROV                           FIRST     *   ;  O(") CHARACTER            
+PROV_TIPO_PROV                       NEXT     *   ;  O(") CHARACTER            
+PROV_RAZON_SOCIAL                    NEXT     *   ;  O(") CHARACTER            
+PROV_NOMBRE                          NEXT     *   ;  O(") CHARACTER            
+PROV_ESTADO                          NEXT     *   ;  O(") CHARACTER            
+PROV_CIUD                            NEXT     *   ;  O(") CHARACTER            
+PROV_DPTO                            NEXT     *   ;  O(") CHARACTER            
+PROV_PAIS                            NEXT     *   ;  O(") CHARACTER            
+PROV_SUBCATEGORIA                    NEXT     *   ;  O(") CHARACTER            
+PROV_CATEGORIA                       NEXT     *   ;  O(") CHARACTER            
+PROV_CORREO                          NEXT     *   ;  O(") CHARACTER            
+PROV_TELEFONO                        NEXT     *   ;  O(") CHARACTER            
+PROV_TAMANO                          NEXT     *   ;  O(") CHARACTER            
+PROV_CONTACTO                        NEXT     *   ;  O(") CHARACTER            
+PROV_OTRO_CONT                       NEXT     *   ;  O(") CHARACTER            
+    NULL if PROV_OTRO_CONT = BLANKS
+PROV_ULTFEC_FACT                     NEXT     *   ;  O(") CHARACTER            
+    NULL if PROV_ULTFEC_FACT = BLANKS
+PROV_ACCESO_PRTL                     NEXT     *   ;  O(") CHARACTER            
+PROV_USUARIO                         NEXT     *   ;  O(") CHARACTER            
+PROV_CONTRASENA                      NEXT     *   ;  O(") CHARACTER            
+PROV_ROL                             NEXT     *   ;  O(") CHARACTER            
+
+el valor utilizado para el parámetro ROWS ha cambiado de 250 a 203
+
+Tabla GS_PROV.T_PROVEEDORES:
+  675 Filas cargadas correctamente.
+  0 Filas no cargadas debido a errores de datos.
+  0 Filas no cargadas porque todas las cláusulas WHEN han fallado.
+  0 Filas no cargadas porque todos los campos eran nulos.
+
+
+Espacio asignado a matriz de enlace:          1047480 bytes (203 filas)
+Bytes de buffer de lectura: 1048576
+
+Total de registros lógicos omitidos:          0
+Total de registros lógicos leídos:         675
+Total de registros lógicos rechazados:         0
+Total de registros lógicos desechados:        0
+
+La ejecución empezó en Sáb May 11 18:46:19 2024
+La ejecución terminó en Sáb May 11 18:46:19 2024
+
+Tiempo transcurrido:     00:00:00.30
+Tiempo de CPU:         00:00:00.04

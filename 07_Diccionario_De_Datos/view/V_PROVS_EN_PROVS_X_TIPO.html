@@ -1,0 +1,418 @@
+<html>
+<head>
+<meta http-equiv="content-type" content="text/html; charset=Cp1252" />
+<script src="V_PROVS_EN_PROVS_X_TIPO/report.js" type="text/javascript"></script>
+<link href="V_PROVS_EN_PROVS_X_TIPO/report.css" type="text/css" rel="stylesheet">
+</head>
+<body>
+<div class="banner">
+<table width="98%"><tr>
+<td><h2 class="banner">V_PROVS_EN_PROVS_X_TIPO</h2></td>
+</tr></table></div>
+<div id="maintabs">
+<div class="currentmaintab" onclick="onSelectMainTab(this, 0)">
+<div>
+<p>Columnas</p>
+</div>
+</div>
+<div class="maintab" onclick="onSelectMainTab(this, 1)">
+<div>
+<p>Permisos</p>
+</div>
+</div>
+<div class="maintab" onclick="onSelectMainTab(this, 2)">
+<div>
+<p>Dependencias</p>
+</div>
+</div>
+<div class="maintab" onclick="onSelectMainTab(this, 3)">
+<div>
+<p>Detalles</p>
+</div>
+</div>
+<div class="maintab" onclick="onSelectMainTab(this, 4)">
+<div>
+<p>Disparadores</p>
+</div>
+</div>
+<div class="maintab" onclick="onSelectMainTab(this, 5)">
+<div>
+<p>Errores</p>
+</div>
+</div>
+</div>
+<br/>
+<div id="masterreports">
+<div id="Master.0">
+<div class="currentmasterreport">
+<table id="Table.0" cellpadding="0" cellspacing="0" summary="">
+<tr>
+<th>COLUMN_NAME</th>
+<th>DATA_TYPE</th>
+<th>NULLABLE</th>
+<th>DATA_DEFAULT</th>
+<th>COLUMN_ID</th>
+<th>COMMENTS</th>
+<th>INSERTABLE</th>
+<th>UPDATABLE</th>
+<th>DELETABLE</th>
+</tr>
+<tr onclick="table_onSelectMasterRow(this, 0, 0)" class="currentrow">
+<td class="currentcell">PROV_NIT</td>
+<td class="currentcell">VARCHAR2(20)</td>
+<td class="currentcell">No</td>
+<td class="currentcell">null</td>
+<td class="currentcell">1</td>
+<td class="currentcell">null</td>
+<td class="currentcell">YES</td>
+<td class="currentcell">YES</td>
+<td class="currentcell">YES</td>
+</tr>
+<tr onclick="table_onSelectMasterRow(this, 0, 1)">
+<td>PROV_TIPO</td>
+<td>VARCHAR2(20)</td>
+<td>Yes</td>
+<td>null</td>
+<td>2</td>
+<td>null</td>
+<td>NO</td>
+<td>NO</td>
+<td>NO</td>
+</tr>
+<tr onclick="table_onSelectMasterRow(this, 0, 2)">
+<td>PROV_RAZON_SOCIAL</td>
+<td>VARCHAR2(150)</td>
+<td>No</td>
+<td>null</td>
+<td>3</td>
+<td>null</td>
+<td>YES</td>
+<td>YES</td>
+<td>YES</td>
+</tr>
+<tr onclick="table_onSelectMasterRow(this, 0, 3)">
+<td>PROV_NOMBRE</td>
+<td>VARCHAR2(100)</td>
+<td>No</td>
+<td>null</td>
+<td>4</td>
+<td>null</td>
+<td>YES</td>
+<td>YES</td>
+<td>YES</td>
+</tr>
+<tr onclick="table_onSelectMasterRow(this, 0, 4)">
+<td>PROV_NOMB_CTO_ORIG</td>
+<td>VARCHAR2(101)</td>
+<td>Yes</td>
+<td>null</td>
+<td>5</td>
+<td>null</td>
+<td>NO</td>
+<td>NO</td>
+<td>NO</td>
+</tr>
+<tr onclick="table_onSelectMasterRow(this, 0, 5)">
+<td>PROV_CRRO_CTO_ORIG</td>
+<td>VARCHAR2(80)</td>
+<td>No</td>
+<td>null</td>
+<td>6</td>
+<td>null</td>
+<td>NO</td>
+<td>NO</td>
+<td>NO</td>
+</tr>
+<tr onclick="table_onSelectMasterRow(this, 0, 6)">
+<td>PROV_TELF_CTO_ORIG</td>
+<td>NUMBER(20)</td>
+<td>No</td>
+<td>null</td>
+<td>7</td>
+<td>null</td>
+<td>NO</td>
+<td>NO</td>
+<td>NO</td>
+</tr>
+<tr onclick="table_onSelectMasterRow(this, 0, 7)">
+<td>PROV_NOMB_CTO_OTRO</td>
+<td>VARCHAR2(101)</td>
+<td>Yes</td>
+<td>null</td>
+<td>8</td>
+<td>null</td>
+<td>NO</td>
+<td>NO</td>
+<td>NO</td>
+</tr>
+<tr onclick="table_onSelectMasterRow(this, 0, 8)">
+<td>PROV_CRRO_CTO_OTRO</td>
+<td>VARCHAR2(80)</td>
+<td>Yes</td>
+<td>null</td>
+<td>9</td>
+<td>null</td>
+<td>NO</td>
+<td>NO</td>
+<td>NO</td>
+</tr>
+<tr onclick="table_onSelectMasterRow(this, 0, 9)">
+<td>PROV_TELF_CTO_OTRO</td>
+<td>NUMBER(20)</td>
+<td>Yes</td>
+<td>null</td>
+<td>10</td>
+<td>null</td>
+<td>NO</td>
+<td>NO</td>
+<td>NO</td>
+</tr>
+</table>
+</div>
+</div>
+<div id="Master.1">
+<div class="masterreport">
+<table id="Table.1" cellpadding="0" cellspacing="0" summary="">
+<tr>
+<th>PRIVILEGE</th>
+<th>GRANTEE</th>
+<th>GRANTABLE</th>
+<th>GRANTOR</th>
+<th>OBJECT_NAME</th>
+</tr>
+</table>
+</div>
+</div>
+<div id="Master.2">
+<div class="masterreport">
+<table id="Table.2" cellpadding="0" cellspacing="0" summary="">
+<tr>
+<th>OWNER</th>
+<th>NAME</th>
+<th>TYPE</th>
+<th>REFERENCED_OWNER</th>
+<th>REFERENCED_NAME</th>
+<th>REFERENCED_TYPE</th>
+</tr>
+</table>
+<br/>
+<hr/>
+<br/><div id="ChildTabs.2">
+<div class="currentchildtab" onclick="onSelectChildTab(this, 0)">
+<div>
+<p>Referencias</p>
+</div>
+</div>
+</div>
+<br/>
+<div id="ChildReports.2">
+</div>
+</div>
+</div>
+<div id="Master.3">
+<div class="masterreport">
+<table id="Table.3" cellpadding="0" cellspacing="0" summary="">
+<th>NAME</th>
+<th>VALUE</th>
+</tr>
+<tr>
+<td>CREATED</td>
+<td>17/05/24</td>
+</tr>
+<tr>
+<td>LAST_DDL_TIME</td>
+<td>18/05/24</td>
+</tr>
+<tr>
+<td>OWNER</td>
+<td>GS_PROV</td>
+</tr>
+<tr>
+<td>VIEW_NAME</td>
+<td>V_PROVS_EN_PROVS_X_TIPO</td>
+</tr>
+<tr>
+<td>TEXT_LENGTH</td>
+<td>935</td>
+</tr>
+<tr>
+<td>TEXT</td>
+<td>SELECT&nbsp;prov_prov
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;,DECODE(
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;prov_tipo_prov
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;,'N',&nbsp;'PROVEEDOR&nbsp;NATURAL'
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;,'J',&nbsp;'PROVEEDOR&nbsp;JURIDICO'
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;,'E',&nbsp;'PROVEEDOR&nbsp;EXTRANJERO'
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;,&nbsp;'SIN&nbsp;DEFINIR'
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;)&nbsp;AS&nbsp;prov_tipo_prov
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;,prov_razon_social
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;,prov_nombre
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;,(ctos_orig.ctos_nombres&nbsp;||&nbsp;'&nbsp;'&nbsp;||&nbsp;ctos_orig.ctos_apellidos)
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;,ctos_orig.ctos_correo
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;,ctos_orig.ctos_telefono
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;,DECODE&nbsp;(
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;ctos_otro.ctos_nombres
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;,&nbsp;NULL,&nbsp;NULL
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;,&nbsp;ctos_otro.ctos_nombres&nbsp;||&nbsp;'&nbsp;'&nbsp;||&nbsp;ctos_otro.ctos_apellidos
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;)
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;,ctos_otro.ctos_correo
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;,ctos_otro.ctos_telefono
+&nbsp;&nbsp;FROM&nbsp;t_proveedores
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;,t_contactos&nbsp;ctos_orig
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;,t_contactos&nbsp;ctos_otro
+&nbsp;WHERE&nbsp;prov_contacto&nbsp;&nbsp;=&nbsp;ctos_orig.ctos_ctos
+&nbsp;&nbsp;&nbsp;AND&nbsp;prov_otro_cont&nbsp;=&nbsp;ctos_otro.ctos_ctos&nbsp;(+)
+&nbsp;&nbsp;&nbsp;AND&nbsp;prov_tipo_prov&nbsp;=&nbsp;NVL(q_proveedores.obtener_vg_tipo_prov_2,&nbsp;prov_tipo_prov)</td>
+</tr>
+<tr>
+<td>TEXT_VC</td>
+<td>SELECT&nbsp;prov_prov
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;,DECODE(
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;prov_tipo_prov
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;,'N',&nbsp;'PROVEEDOR&nbsp;NATURAL'
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;,'J',&nbsp;'PROVEEDOR&nbsp;JURIDICO'
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;,'E',&nbsp;'PROVEEDOR&nbsp;EXTRANJERO'
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;,&nbsp;'SIN&nbsp;DEFINIR'
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;)&nbsp;AS&nbsp;prov_tipo_prov
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;,prov_razon_social
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;,prov_nombre
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;,(ctos_orig.ctos_nombres&nbsp;||&nbsp;'&nbsp;'&nbsp;||&nbsp;ctos_orig.ctos_apellidos)
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;,ctos_orig.ctos_correo
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;,ctos_orig.ctos_telefono
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;,DECODE&nbsp;(
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;ctos_otro.ctos_nombres
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;,&nbsp;NULL,&nbsp;NULL
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;,&nbsp;ctos_otro.ctos_nombres&nbsp;||&nbsp;'&nbsp;'&nbsp;||&nbsp;ctos_otro.ctos_apellidos
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;)
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;,ctos_otro.ctos_correo
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;,ctos_otro.ctos_telefono
+&nbsp;&nbsp;FROM&nbsp;t_proveedores
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;,t_contactos&nbsp;ctos_orig
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;,t_contactos&nbsp;ctos_otro
+&nbsp;WHERE&nbsp;prov_contacto&nbsp;&nbsp;=&nbsp;ctos_orig.ctos_ctos
+&nbsp;&nbsp;&nbsp;AND&nbsp;prov_otro_cont&nbsp;=&nbsp;ctos_otro.ctos_ctos&nbsp;(+)
+&nbsp;&nbsp;&nbsp;AND&nbsp;prov_tipo_prov&nbsp;=&nbsp;NVL(q_proveedores.obtener_vg_tipo_prov_2,&nbsp;prov_tipo_prov)</td>
+</tr>
+<tr>
+<td>TYPE_TEXT_LENGTH</td>
+<td>null</td>
+</tr>
+<tr>
+<td>TYPE_TEXT</td>
+<td>null</td>
+</tr>
+<tr>
+<td>OID_TEXT_LENGTH</td>
+<td>null</td>
+</tr>
+<tr>
+<td>OID_TEXT</td>
+<td>null</td>
+</tr>
+<tr>
+<td>VIEW_TYPE_OWNER</td>
+<td>null</td>
+</tr>
+<tr>
+<td>VIEW_TYPE</td>
+<td>null</td>
+</tr>
+<tr>
+<td>SUPERVIEW_NAME</td>
+<td>null</td>
+</tr>
+<tr>
+<td>EDITIONING_VIEW</td>
+<td>N</td>
+</tr>
+<tr>
+<td>READ_ONLY</td>
+<td>N</td>
+</tr>
+<tr>
+<td>CONTAINER_DATA</td>
+<td>N</td>
+</tr>
+<tr>
+<td>BEQUEATH</td>
+<td>DEFINER</td>
+</tr>
+<tr>
+<td>ORIGIN_CON_ID</td>
+<td>1</td>
+</tr>
+<tr>
+<td>DEFAULT_COLLATION</td>
+<td>USING_NLS_COMP</td>
+</tr>
+<tr>
+<td>CONTAINERS_DEFAULT</td>
+<td>NO</td>
+</tr>
+<tr>
+<td>CONTAINER_MAP</td>
+<td>NO</td>
+</tr>
+<tr>
+<td>EXTENDED_DATA_LINK</td>
+<td>NO</td>
+</tr>
+<tr>
+<td>EXTENDED_DATA_LINK_MAP</td>
+<td>NO</td>
+</tr>
+<tr>
+<td>HAS_SENSITIVE_COLUMN</td>
+<td>NO</td>
+</tr>
+<tr>
+<td>DUPLICATED</td>
+<td>N</td>
+</tr>
+<tr>
+<td>SHARDED</td>
+<td>N</td>
+</tr>
+</table>
+</div>
+</div>
+<div id="Master.4">
+<div class="masterreport">
+<table id="Table.4" cellpadding="0" cellspacing="0" summary="">
+<tr>
+<th>OWNER</th>
+<th>TRIGGER_NAME</th>
+<th>TRIGGER_TYPE</th>
+<th>TRIGGERING_EVENT</th>
+<th>STATUS</th>
+<th>OBJECT_ID</th>
+</tr>
+</table>
+<br/>
+<hr/>
+<br/><div id="ChildTabs.4">
+<div class="currentchildtab" onclick="onSelectChildTab(this, 0)">
+<div>
+<p></p>
+</div>
+</div>
+</div>
+<br/>
+<div id="ChildReports.4">
+</div>
+</div>
+</div>
+<div id="Master.5">
+<div class="masterreport">
+<table id="Table.5" cellpadding="0" cellspacing="0" summary="">
+<tr>
+<th>ATTRIBUTE</th>
+<th>Line:Position</th>
+<th>TEXT</th>
+</tr>
+</table>
+</div>
+</div>
+</div>
+</body>
+</html>

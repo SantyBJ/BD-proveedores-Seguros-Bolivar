@@ -1,0 +1,71 @@
+
+SQL*Loader: Release 18.0.0.0.0 - Production on Sáb May 11 18:29:59 2024
+Version 18.4.0.0.0
+
+Copyright (c) 1982, 2019, Oracle and/or its affiliates.  All rights reserved.
+
+Archivo de Control:   ./D_EMPLEADOS.CTL
+Juego de caracteres UTF8 especificado para todas las entradas.
+
+Archivo de Datos:      ./D_EMPLEADOS.CTL
+  Archivo de Errores:     ./D_EMPLEADOS.bad
+  Desechar Archivo:  ninguno especificado
+ 
+ (Permitir todos los registros desechados)
+
+Número a cargar: ALL
+Número que omitir: 0
+Errores permitidos: 50
+Matriz de enlace:     250 filas, máximo de 1048576 bytes
+Continuación:    ninguno especificado
+Ruta de acceso utilizada:      Convencional
+
+Tabla GS_PROV.T_EMPLEADOS, cargada de cada registro lógico.
+Opción INSERT activa para esta tabla: APPEND
+
+   Nombre Columna                  Posición   Long  Term Entorno Tipo de Dato
+------------------------------ ---------- ----- ---- ---- ---------------------
+EMPL_EMPL                           FIRST     *   ;  O(") CHARACTER            
+EMPL_TIPO_DOCUMENTO                  NEXT     *   ;  O(") CHARACTER            
+EMPL_NOMBRES                         NEXT     *   ;  O(") CHARACTER            
+EMPL_APELLIDOS                       NEXT     *   ;  O(") CHARACTER            
+EMPL_CARGO                           NEXT     *   ;  O(") CHARACTER            
+EMPL_DEPENDENCIA                     NEXT     *   ;  O(") CHARACTER            
+EMPL_AREA                            NEXT     *   ;  O(") CHARACTER            
+EMPL_ESTADO                          NEXT     *   ;  O(") CHARACTER            
+EMPL_CIUDAD_NAC                      NEXT     *   ;  O(") CHARACTER            
+EMPL_DPTMNTO_NAC                     NEXT     *   ;  O(") CHARACTER            
+EMPL_PAIS_NAC                        NEXT     *   ;  O(") CHARACTER            
+EMPL_FECHA_NAC                       NEXT     *   ;  O(") CHARACTER            
+EMPL_CIUDAD_RES                      NEXT     *   ;  O(") CHARACTER            
+EMPL_DPTMNTO_RES                     NEXT     *   ;  O(") CHARACTER            
+EMPL_PAIS_RES                        NEXT     *   ;  O(") CHARACTER            
+EMPL_DIRECCION                       NEXT     *   ;  O(") CHARACTER            
+EMPL_CORREO                          NEXT     *   ;  O(") CHARACTER            
+EMPL_TELEFONO                        NEXT     *   ;  O(") CHARACTER            
+EMPL_USUARIO                         NEXT     *   ;  O(") CHARACTER            
+EMPL_CONTRASENA                      NEXT     *   ;  O(") CHARACTER            
+EMPL_ROL                             NEXT     *   ;  O(") CHARACTER            
+
+el valor utilizado para el parámetro ROWS ha cambiado de 250 a 193
+
+Tabla GS_PROV.T_EMPLEADOS:
+  30 Filas cargadas correctamente.
+  0 Filas no cargadas debido a errores de datos.
+  0 Filas no cargadas porque todas las cláusulas WHEN han fallado.
+  0 Filas no cargadas porque todos los campos eran nulos.
+
+
+Espacio asignado a matriz de enlace:          1045674 bytes (193 filas)
+Bytes de buffer de lectura: 1048576
+
+Total de registros lógicos omitidos:          0
+Total de registros lógicos leídos:          30
+Total de registros lógicos rechazados:         0
+Total de registros lógicos desechados:        0
+
+La ejecución empezó en Sáb May 11 18:29:59 2024
+La ejecución terminó en Sáb May 11 18:30:01 2024
+
+Tiempo transcurrido:     00:00:01.97
+Tiempo de CPU:         00:00:00.02

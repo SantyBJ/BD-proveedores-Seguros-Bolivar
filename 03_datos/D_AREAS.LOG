@@ -1,0 +1,51 @@
+
+SQL*Loader: Release 18.0.0.0.0 - Production on Sáb Mar 30 20:57:30 2024
+Version 18.4.0.0.0
+
+Copyright (c) 1982, 2019, Oracle and/or its affiliates.  All rights reserved.
+
+Archivo de Control:   .\D_AREAS.CTL
+Juego de caracteres UTF8 especificado para todas las entradas.
+
+Archivo de Datos:      .\D_AREAS.CTL
+  Archivo de Errores:     .\D_AREAS.bad
+  Desechar Archivo:  ninguno especificado
+ 
+ (Permitir todos los registros desechados)
+
+Número a cargar: ALL
+Número que omitir: 0
+Errores permitidos: 50
+Matriz de enlace:     250 filas, máximo de 1048576 bytes
+Continuación:    ninguno especificado
+Ruta de acceso utilizada:      Convencional
+
+Tabla GS_PROV.T_AREA, cargada de cada registro lógico.
+Opción INSERT activa para esta tabla: APPEND
+
+   Nombre Columna                  Posición   Long  Term Entorno Tipo de Dato
+------------------------------ ---------- ----- ---- ---- ---------------------
+AREA_AREA                           FIRST     *   ;  O(") CHARACTER            
+AREA_NOMBRE                          NEXT     *   ;  O(") CHARACTER            
+
+
+Tabla GS_PROV.T_AREA:
+  3 Filas cargadas correctamente.
+  0 Filas no cargadas debido a errores de datos.
+  0 Filas no cargadas porque todas las cláusulas WHEN han fallado.
+  0 Filas no cargadas porque todos los campos eran nulos.
+
+
+Espacio asignado a matriz de enlace:           129000 bytes (250 filas)
+Bytes de buffer de lectura: 1048576
+
+Total de registros lógicos omitidos:          0
+Total de registros lógicos leídos:           3
+Total de registros lógicos rechazados:         0
+Total de registros lógicos desechados:        0
+
+La ejecución empezó en Sáb Mar 30 20:57:30 2024
+La ejecución terminó en Sáb Mar 30 20:57:31 2024
+
+Tiempo transcurrido:     00:00:01.01
+Tiempo de CPU:         00:00:00.03
